@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "about": "Tietoa",
+    "projects": "Projektit",
+    "interests": "Kiinnostukset"
+  },
+  "hero": {
+    "kicker": "Portfolio 2026 · Suomi",
+    "name": "Jade Pitkänen",
+    "role": "Tietotekniikan maisteriopiskelija · Tampereen yliopisto",
+    "about": "Suoritan tietotekniikan maisteriopintoja ja etsin työtä tai harjoittelupaikkaa Suomesta. Olen suorittanut ohjelmistotekniikan kandidaatin tutkinnon oivallisesti, ja keskityn nykyään tekoälyn käytännönläheisiin ja tietoturvallisiin sovelluksiin ohjelmistokehityksessä. Olen tunnollinen ja tasapainoinen työntekijä, joka haluaa oppia uutta ja tehdä asiat hyvin. Tulen toimeen kaikkien kanssa, enkä pelkää ottaa johtajan roolia ryhmissä.",
+    "portraitAlt": "Jade Pitkänen seisomassa laiturilla mustavalkoisen koiransa kanssa Tampereella, Näsinneula taustalla."
+  },
+  "contacts": [
+    {
+      "label": "Sähköposti",
+      "href": "mailto:jade.pitkanen18@gmail.com",
+      "text": "jade.pitkanen18@gmail.com",
+      "external": false
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Jaduli",
+      "text": "github.com/Jaduli",
+      "external": true
+    },
+    {
+      "label": "Lähdekoodi",
+      "href": "https://github.com/Jaduli/Portfolio_2026",
+      "text": "github.com/Jaduli/Portfolio_2026",
+      "external": true
+    }
+  ],
+  "projects": {
+    "kicker": "Esimerkki koulu- ja henkilökohtaisia projekteja",
+    "heading": "Kolme kiinnostavaa projektia",
+    "intro": "Klikkaa projektista avataksesi sen GitHub-hakemiston.",
+    "loading": "Ladataan projekteja…",
+    "error": "Projektien lataaminen epäonnistui. Laita sähköpostia Flask-serveristä, jos viitsit :)"
+  },
+  "interests": {
+    "kicker": "Mitä haluan oppia seuraavaksi",
+    "heading": "Kiinnostuksen kohteet",
+    "intro": "Asiat, joista haluan enemmän kokemusta.",
+    "items": [
+      {
+        "title": "Ohjelmointi",
+        "body": "Tykkään ohjelmoinnista ja ongelmanratkaisusta. Vaikka tekoäly pystyisi sen tekemään, aion yhä haastaa mieltäni ja oppia jatkuvasti."
+      },
+      {
+        "title": "Tekoäly ohjelmistokehityksessä",
+        "body": "Koodin selittämisestä täysin automatisoituihin prosesseihin — haluan ymmärtää tekoälyn mahdollisuudet, riskit ja hyödyt."
+      },
+      {
+        "title": "Tekoälyn käyttökohteet",
+        "body": "Viihde, opiskeluavustaja, kuvankäsittely — tekoälylle löytyy monenlaisia käyttökohteita, ja useimmat niistä kiinnostavat minua."
+      }
+    ],
+    "futureKicker": "Seuraavaksi",
+    "futureHeading": "Tulevat projektit",
+    "future": [
+      {
+        "title": "Diplomityö: Zero-Developer Software Engineering — An End-to-End AI Pipeline",
+        "body": "Haluan tutkia täysin automatisoitua ohjelmistokehitysprosessia, joka kattaa kaiken ensimmäisestä keskustelusta asiakkaan kanssa valmiiseen tuotteeseen asti."
+      },
+      {
+        "title": "Applikaatio: Tekoälyohjelmistokehittäjä",
+        "body": "Sovellus, jolla kuka tahansa voi luoda yksinkertaisen ohjelman, kuten muistiinpanosovelluksen, laskimen tai ristinollapelin, kuvailemalla haluamansa ominaisuudet chat-käyttöliittymässä. Tekoäly huolehtii suunnittelusta, teknologiavalinnoista, toteutuksesta, testauksesta, ja toimituksesta."
+      },
+      {
+        "title": "Verkkosovellus: Tekoälyroolipeli",
+        "body": "Haluan jatkokehittää D&D-tyylistä tekoälyroolipeliäni lisäämällä käyttäjähallinnan, parantamalla käyttöliittymää ja tekemällä pelistä ystäville julkaistavan version. Jos sovellus saa tarpeeksi hyvää palautetta, siitä voisi kehittää tilauspohjaisen verkkopalvelun."
+      }
+    ]
+  },
+  "chat": {
+    "open": "Avaa avustaja",
+    "close": "Sulje avustaja",
+    "title": "Kysy minulta",
+    "greeting": "Hei! Olen Jaden tekoälyversio. Voit kysyä esimerkiksi opinnoistani, harrastuksistani tai osaamisestani. Muista, että minua ohjaa tekoälymalli, eivätkä luonteeni tai tietoni vastaa täysin elävää vastinettani.",
+    "placeholder": "Kysy opinnoista, luonteesta, tai kiinnostuksen kohteesta",
+    "send": "Lähetä",
+    "thinking": "Mietin vastausta…"
+  },
+  "footer": "Kiinnostuitko? Tutustu ansioluettelooni tai kysy lisää sähköpostin kautta: jade.pitkanen18@gmail.com 🩷"
+}

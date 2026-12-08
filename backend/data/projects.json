@@ -1,0 +1,41 @@
+[
+  {
+    "repository": "https://github.com/Jaduli/HTI560_ExamPrepBot_GroupApinat",
+    "image": "/images/study_assistant.png",
+    "tech": ["Python", "Flask", "Node.js"],
+    "title": {
+      "en": "AI Study Assistant",
+      "fi": "Tekoälypohjainen opiskeluavustaja"
+    },
+    "summary": {
+      "en": "Group conversational AI project: an application that generates questions from study materials provided by the user (PDF or PowerPoint) and includes a chat interface for asking questions and requesting hints. Useful for exam preparation.",
+      "fi": "Ryhmäprojektina toteutettu keskusteleva tekoälysovellus, joka laatii kysymyksiä käyttäjän antamista PDF- tai PowerPoint-materiaaleista. Sovelluksessa voi myös kysyä aiheesta ja pyytää vihjeitä. Se sopii esimerkiksi tenttiin valmistautumiseen."
+    }
+  },
+  {
+    "repository": "https://github.com/Jaduli/MetlabsRegistry",
+    "image": "/images/metlabs_registry.png",
+    "tech": ["Vue.js", "Django", "Docker", "PostgreSQL"],
+    "title": {
+      "en": "Metlabs Registry",
+      "fi": "Metlabs Registry"
+    },
+    "summary": {
+      "en": "Group software engineering project: a database for storing, editing, and looking up information about laboratory equipment at Tampere University. It uses a sentence transformer for AI-powered translations and database searches.",
+      "fi": "Ryhmäprojektina toteutettu tietokanta Tampereen yliopiston laboratorioiden laitteita koskevien tietojen tallentamiseen, muokkaamiseen ja hakuun. Projekti hyödyntää Sentence Transformer -mallia tekoälypohjaisissa käännöksissä ja tietokantahauissa."
+    }
+  },
+  {
+    "repository": "https://github.com/Jaduli/AI-RPG",
+    "image": "/images/ai_rpg.png",
+    "tech": ["Flask", "Vue.js", "Docker", "Ollama", "SQLite", "FAISS"],
+    "title": {
+      "en": "AI RPG App",
+      "fi": "Tekoälyroolipelisovellus"
+    },
+    "summary": {
+      "en": "A personal project: an AI-powered RPG app with features such as context tracking, skill progression, and automatic saving. Be anyone, do anything — the AI handles the rest.",
+      "fi": "Henkilökohtainen projekti: tekoälypohjainen roolipelisovellus, joka sisältää esimerkiksi pelitilanteen seurannan, taitojen kehittämisen ja automaattisen tallennuksen. Voit olla kuka tahansa ja tehdä mitä tahansa — tekoäly hoitaa loput."
+    }
+  }
+]

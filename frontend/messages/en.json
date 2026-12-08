@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "interests": "Interests"
+  },
+  "hero": {
+    "kicker": "Portfolio 2026 · Finland",
+    "name": "Jade Pitkänen",
+    "role": "Master's student in Software Engineering · Tampere University",
+    "about": "I am studying a master's degree in Software Engineering and looking for a job or internship in Finland. I hold a bachelor's degree in Software Engineering with honors and I'm currently focused on the practical, secure applications of AI in software development. I am a dedicated, level-headed worker who is motivated to learn and do things right. I get along well with others and aren't afraid to take the leadership role in groups.",
+    "portraitAlt": "Jade Pitkänen standing on a pier with her black-and-white dog, Näsinneula tower in the background."
+  },
+  "contacts": [
+    {
+      "label": "Email",
+      "href": "mailto:jade.pitkanen18@gmail.com",
+      "text": "jade.pitkanen18@gmail.com",
+      "external": false
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Jaduli",
+      "text": "github.com/Jaduli",
+      "external": true
+    },
+    {
+      "label": "Source code",
+      "href": "https://github.com/Jaduli/Portfolio_2026",
+      "text": "github.com/Jaduli/Portfolio_2026",
+      "external": true
+    }
+  ],
+  "projects": {
+    "kicker": "Example study and personal projects",
+    "heading": "Three Interesting Projects",
+    "intro": "Click on a project to view its GitHub repository.",
+    "loading": "Loading projects…",
+    "error": "Projects could not be loaded. Email me about the Flask server, if you have the time :)"
+  },
+  "interests": {
+    "kicker": "What I want to learn next",
+    "heading": "Interests",
+    "intro": "The work I'm looking to get more experience in.",
+    "items": [
+      {
+        "title": "Programming",
+        "body": "I love coding and problem solving. Even if AI can do it, I'll still keep challenging my mind through continuous learning and improvement."
+      },
+      {
+        "title": "AI in Software Engineering",
+        "body": "From code explanations to fully automated AI pipelines, I'm curious about AI's capabilities, risks, and benefits."
+      },
+      {
+        "title": "Applications of AI",
+        "body": "Entertainment, study assistants, image processing — AI has a wide range of applications, and I'm interested in most of them."
+      }
+    ],
+    "futureKicker": "Next",
+    "futureHeading": "Future projects",
+    "future": [
+      {
+        "title": "Master's thesis: Zero-Developer Software Engineering — An End-to-End AI Pipeline",
+        "body": "I am interested in researching a fully automated software-engineering pipeline, all the way through the first conversation with the customer to the delivery of the finished product."
+      },
+      {
+        "title": "Application: An AI Software Developer",
+        "body": "An app anyone can use to create a simple application, for example a notes app, calculator, or tic-tac-toe game, by describing its features through a chat interface. The AI handles the design, tech stack, development, testing, and delivery."
+      },
+      {
+        "title": "Website: AI RPG",
+        "body": "Further development of my D&D-style AI RPG, including user accounts, an improved interface, and a version I can deploy for friends to play. With enough positive feedback, the app could become a subscription-based product."
+      }
+    ]
+  },
+  "chat": {
+    "open": "Open assistant",
+    "close": "Close assistant",
+    "title": "Ask about my work",
+    "greeting": "Hi! I'm the AI version of Jade. Feel free to ask questions about my studies, hobbies, or work experience. Remember that I am controlled by an AI model and that my nature and information may not be fully comparable to the real me.",
+    "placeholder": "Ask about a project, a course, or an interest",
+    "send": "Send",
+    "thinking": "Thinking…"
+  },
+  "footer": "Like what you see? Check out my CV or send me an email for more  at: jade.pitkanen18@gmail.com 🩷"
+}

@@ -1,0 +1,8 @@
+{% if message %}
+<div class="bubble bubble-user" data-role="user" data-content="{{ message }}">
+  <p>{{ message }}</p>
+</div>
+{% endif %}
+<div class="bubble bubble-assistant" data-role="assistant" data-content="{{ reply }}">
+  <p>{{ reply }}</p>
+</div>

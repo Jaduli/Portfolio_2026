@@ -1,0 +1,29 @@
+{% if error %}
+<p class="fragment-note">{{ error }}</p>
+{% elif projects %}
+<ul class="project-grid">
+  {% for project in projects %}
+  <li class="project-card" style="animation-delay: {{ loop.index0 * 90 }}ms">
+    <a class="project-card-link" href="{{ project.repository }}" target="_blank" rel="noopener noreferrer">
+      <img src="{{ project.image }}" alt="{{ project.title[lang] }}" />
+      <h3>{{ project.title[lang] }}</h3>
+      <p>{{ project.summary[lang] }}</p>
+      <p class="tech-label">{% if lang == "fi" %}Teknologiat{% else %}Technologies{% endif %}</p>
+      <ul class="tech-list">
+        {% for tech in project.tech %}
+        <li>{{ tech }}</li>
+        {% endfor %}
+      </ul>
+      <span class="project-repo-cta">
+        {% if lang == "fi" %}Avaa GitHub-repositorio{% else %}View GitHub repository{% endif %}
+        <span aria-hidden="true">↗</span>
+      </span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="fragment-note">
+  {% if lang == "fi" %}Ei projekteja vielä.{% else %}No projects yet.{% endif %}
+</p>
+{% endif %}
