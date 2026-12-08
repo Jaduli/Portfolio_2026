@@ -60,6 +60,14 @@ The backend exposes:
 
 The browser sends fragment requests to the Next.js origin; the rewrite forwards them to Flask. Flask reads `backend/.env`, project data, and the assistant persona.
 
+## Deploy on Vercel
+
+The root `vercel.json` defines two services: `frontend` (Next.js) and `backend` (Flask). Public `/hx/*` requests are routed to Flask; all other paths go to Next.js. The backend health endpoint is not exposed by the public rewrites.
+
+For local development with the Vercel service routing, install the Vercel CLI and run `vercel dev` from the repository root. The Next.js localhost rewrite is used only outside Vercel, for the two-process development setup above.
+
+Configure `API_URL`, `API_KEY`, and optionally `API_MODEL` as environment variables for the backend service in Vercel. Do not expose the API key to the frontend.
+
 ## Configure the optional chat assistant
 
 The chat endpoint works without an API key by returning a sample-profile response. To connect it to an OpenAI-compatible chat-completions service, set the values in `backend/.env`:

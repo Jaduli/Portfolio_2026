@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   async rewrites() {
+    if (process.env.VERCEL) return [];
+
     return [
       {
         source: "/hx/:path*",
