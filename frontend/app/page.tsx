@@ -71,6 +71,7 @@ export default function Home() {
                 alt={en.hero.portraitAlt}
                 width={720}
                 height={900}
+                unoptimized
                 className="portrait-image"
               />
               <div className="portrait-caption">
